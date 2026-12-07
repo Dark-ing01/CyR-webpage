@@ -13,3 +13,4 @@ pnpm-debug.log*
 .env.*.local
 # macOS
 .DS_Store
+docs/superpowers/
