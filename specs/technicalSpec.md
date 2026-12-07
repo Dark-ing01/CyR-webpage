@@ -49,6 +49,10 @@ The application must use the official Tailwind CSS Vite integration supported by
 
 The project must not use the legacy Tailwind v3 integration.
 
+### Linting
+
+Setup ESLint + typescript-eslint
+
 ### Package Manager
 
 pnpm

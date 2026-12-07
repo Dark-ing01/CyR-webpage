@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/*
+ * Brand design tokens.
+ * Source: specs/technicalSpec.md §9 — Styling and Design System.
+ * Defined once here and consumed as Tailwind utilities (e.g. bg-charcoal,
+ * text-ivory) throughout the application.
+ */
+@theme {
+  --color-charcoal: #171615;
+  --color-ivory: #f3efe8;
+  --color-espresso: #4a3429;
+  --color-taupe: #a18a78;
+  --color-white: #ffffff;
+}
